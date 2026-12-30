@@ -1,15 +1,15 @@
 {
 	"info": {
 		"_postman_id": "210cb8d2-ccc4-4d92-851a-ab7851d5aa05",
-		"name": "Testowa kolekcja reqres.in",
-		"description": "**Cześć! 👋**\n\nTo jest moja testowa kolekcja Postmana, która wykorzystuje darmowe API dostępne na platformie [reqres.in](https://reqres.in).\n\nCelem jej stworzenia było zaprezentowanie moich umiejętności związanych z obsługą Postmana i jego funkcji, takich jak:\n\n- tworzenie kolekcji i requestów,\n    \n- korzystanie ze zmiennych globalnych,\n    \n- korzystanie ze zmiennych środowiskowych (reqres.in ich nie obsługuje, ale mimo to zostały dodane),\n    \n- użycie skryptów post-request oraz testów (test scripts),\n    \n- wyciąganie danych z odpowiedzi i wykorzystywanie ich w kolejnych zapytaniach,\n    \n- organizacja i struktura kolekcji.\n    \n\nDzięki za sprawdzenie! 🙂",
+		"name": "Reqres API tests",
+		"description": "Seven requests covering user management and registration on [Reqres](https://reqres.in). Run the collection in order to capture the created user ID, inspect the status checks and compare valid and invalid registration. The repository includes examples of global and environment variables.",
 		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
 		"_exporter_id": "47197026",
 		"_collection_link": "https://www.postman.com/supply-engineer-6174792-2210625/workspace/micha-kiedrzyn-s-workspace/collection/47197026-210cb8d2-ccc4-4d92-851a-ab7851d5aa05?action=share&source=collection_link&creator=47197026"
 	},
 	"item": [
 		{
-			"name": "Pobierz użytkowników",
+			"name": "List users",
 			"event": [
 				{
 					"listen": "test",
@@ -53,7 +53,7 @@
 			"response": []
 		},
 		{
-			"name": "Utwórz użytkownika",
+			"name": "Create user",
 			"event": [
 				{
 					"listen": "test",
@@ -106,7 +106,7 @@
 			"response": []
 		},
 		{
-			"name": "Aktualizuj użytkownika",
+			"name": "Update user",
 			"event": [
 				{
 					"listen": "test",
@@ -154,7 +154,7 @@
 			"response": []
 		},
 		{
-			"name": "Częściowo aktualizuj użytkownika",
+			"name": "Partially update user",
 			"event": [
 				{
 					"listen": "test",
@@ -202,7 +202,7 @@
 			"response": []
 		},
 		{
-			"name": "Usuń użytkownika",
+			"name": "Delete user",
 			"event": [
 				{
 					"listen": "test",
@@ -250,7 +250,7 @@
 			"response": []
 		},
 		{
-			"name": "Zarejestruj użytkownika",
+			"name": "Register user",
 			"event": [
 				{
 					"listen": "test",
@@ -297,7 +297,7 @@
 			"response": []
 		},
 		{
-			"name": "Niepoprawna rejestracja",
+			"name": "Invalid registration",
 			"event": [
 				{
 					"listen": "test",
